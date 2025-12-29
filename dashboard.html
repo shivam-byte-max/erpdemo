@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ERP Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f2f2f2;
+}
+
+/* HEADER */
+.header{
+  background:#dff5a8;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:8px 12px;
+}
+.header img{height:36px}
+.menu{font-size:22px;color:#2e7d32}
+
+/* NOTICE */
+.notice{
+  background:linear-gradient(90deg,#0a74c9,#4db4ff);
+  color:#fff;
+  text-align:center;
+  padding:6px;
+  font-size:13px;
+}
+
+/* PROFILE */
+.profile{
+  background:linear-gradient(180deg,#0ba2e8,#0b6fb6);
+  margin:10px;
+  border-radius:14px;
+  color:white;
+  text-align:center;
+  padding:16px 10px;
+}
+.profile img{
+  width:100px;
+  height:100px;
+  border-radius:50%;
+  border:3px solid #fff;
+}
+.profile h4{
+  margin:10px 0 4px;
+  font-size:17px;
+}
+.profile p{
+  margin:3px 0;
+  font-size:13px;
+}
+
+/* LINK */
+.link{
+  text-align:center;
+  margin:8px 0;
+}
+.link a{
+  color:red;
+  font-size:14px;
+  font-weight:600;
+  text-decoration:underline;
+}
+
+/* ID TITLE */
+.id-title{
+  background:#fff;
+  margin:10px;
+  padding:12px;
+  border-radius:10px;
+  text-align:center;
+  font-weight:600;
+}
+.id-title i{color:red;margin-right:6px}
+
+/* INFO CARD (🔥 REAL ERP FIX) */
+.info{
+  background:#fff;
+  margin:10px;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+/* 🔥 MAIN FIX HERE */
+.row{
+  display:grid;
+  grid-template-columns: 140px auto; /* fixed label width */
+  gap:8px;                           /* minimum gap */
+  padding:10px 14px;                /* compact height */
+  border-bottom:1px solid #eee;
+  font-size:14px;
+}
+.row:last-child{border:none}
+
+.label{
+  color:#666;
+  font-weight:500;
+}
+.value{
+  color:#111;
+  font-weight:500;
+}
+
+/* SEARCH */
+.search{
+  background:linear-gradient(180deg,#0ba2e8,#0b6fb6);
+  padding:14px 10px;
+}
+.search input{
+  width:100%;
+  border:none;
+  border-radius:25px;
+  padding:10px 16px;
+  font-size:14px;
+}
+
+/* MODULES */
+.modules{
+  background:linear-gradient(180deg,#0ba2e8,#0b6fb6);
+  padding:16px 10px 80px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.module{
+  text-align:center;
+  color:#fff;
+  font-size:13px;
+}
+.module i{
+  font-size:28px;
+  margin-bottom:6px;
+}
+
+/* ICON COLORS */
+.academic{color:#ffd166}
+.fee{color:#6ee7b7}
+.circular{color:#fca5a5}
+.exam{color:#93c5fd}
+.placement{color:#c4b5fd}
+.hostel{color:#fdba74}
+
+/* BOTTOM NAV */
+.bottom{
+  position:fixed;
+  bottom:0;
+  width:100%;
+  background:#6f6f6f;
+  display:flex;
+  justify-content:space-around;
+  padding:8px 0;
+  color:#fff;
+}
+.bottom i{font-size:20px}
+.bottom span{font-size:11px;display:block}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <img src="https://content3.jdmagicbox.com/comp/varanasi/s9/0542px542.x542.160609070042.k9s9/catalogue/graphic-era-deemed-tobe-university-dehradun-durgakund-varanasi-education-counselling-services-dselwjjd3z.jpg">
+  <i class="fa fa-bars menu"></i>
+</div>
+
+<div class="notice">75% attendance is mandatory</div>
+
+<!-- PROFILE -->
+<div class="profile">
+  <img src="https://i.imgur.com/0y0y0y0.png">
+  <h4>SHIVAM DABRAL</h4>
+  <p>2510090007</p>
+  <p><i class="fa fa-envelope"></i> dabralsivam15@gmail.com</p>
+  <p><i class="fa fa-phone"></i> 7078448339</p>
+</div>
+
+<div class="link">
+  <a href="#">Provisional Admission Letter</a>
+</div>
+
+<div class="id-title">
+  <i class="fa fa-id-card"></i> ID Card
+</div>
+
+<!-- INFO -->
+<div class="info">
+  <div class="row"><span class="label">Father Name :</span><span class="value">LATE AJAY DABRAL</span></div>
+  <div class="row"><span class="label">Mother Name :</span><span class="value">RASHMI DABRAL</span></div>
+  <div class="row"><span class="label">D.O.B :</span><span class="value">19/07/2007</span></div>
+  <div class="row"><span class="label">Official Email :</span><span class="value">2510090007@geu.ac.in</span></div>
+  <div class="row"><span class="label">College :</span><span class="value">Graphic Era (Deemed to be University)</span></div>
+  <div class="row"><span class="label">Course :</span><span class="value">BCA (Artificial Intelligence & Data Science)</span></div>
+  <div class="row"><span class="label">Specialization :</span><span class="value">-</span></div>
+  <div class="row"><span class="label">Year/Sem :</span><span class="value">1</span></div>
+  <div class="row"><span class="label">Branch :</span><span class="value">N/A</span></div>
+  <div class="row"><span class="label">Section :</span><span class="value">SEC-A1</span></div>
+  <div class="row"><span class="label">Class Roll No :</span><span class="value">76</span></div>
+  <div class="row"><span class="label">Enroll No :</span><span class="value">GE-25216437</span></div>
+  <div class="row"><span class="label">University Roll No :</span><span class="value">2106437</span></div>
+  <div class="row"><span class="label">HighSchool % :</span><span class="value">74.5</span></div>
+  <div class="row"><span class="label">Intermediate % :</span><span class="value">0</span></div>
+  <div class="row"><span class="label">Status :</span><span class="value">Active</span></div>
+</div>
+
+<!-- SEARCH -->
+<div class="search">
+  <input type="text" placeholder="Search Modules...">
+</div>
+
+<!-- MODULES -->
+<div class="modules">
+  <div class="grid">
+    <div class="module"><i class="fa fa-book academic"></i><div>Academic</div></div>
+    <div class="module" onclick="window.location='fee.html'" ><i class="fa fa-wallet fee"></i><div >Fee</div></div>
+    <div class="module"><i class="fa fa-bullhorn circular"></i><div>Circular</div></div>
+    <div class="module"><i class="fa fa-file exam"></i><div>Exam</div></div>
+    <div class="module"><i class="fa fa-briefcase placement"></i><div>Placement</div></div>
+    <div class="module"><i class="fa fa-bed hostel"></i><div>Hostel</div></div>
+  </div>
+</div>
+
+<!-- BOTTOM NAV -->
+<div class="bottom">
+  <div><i class="fa fa-home"></i><span>Home</span></div>
+  <div><i class="fa fa-chart-bar"></i><span>Dashboard</span></div>
+  <div><i class="fa fa-file"></i><span>Assignment</span></div>
+  <div><i class="fa fa-wallet"></i><span>Fee</span></div>
+  <div><i class="fa fa-cog"></i><span>Settings</span></div>
+</div>
+
+</body>
+</html>

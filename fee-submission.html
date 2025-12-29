@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fee Submission</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+  font-family: Arial, sans-serif;
+  background:#f2f2f2;
+  margin:0;
+  padding:20px;
+}
+
+/* NOTICE */
+.notice{
+  color:red;
+  font-size:14px;
+  margin-bottom:12px;
+}
+.notice div{margin-bottom:4px}
+
+/* WRAPPER */
+.wrapper{
+  display:flex;
+  gap:20px;
+  align-items:flex-start;
+}
+
+/* LEFT PANEL */
+.left{
+  flex:2;
+  background:#fff;
+  border:1px solid #b7cfe7;
+  border-radius:4px;
+}
+.left h3{
+  margin:0;
+  padding:10px;
+  background:#eef6fd;
+  border-bottom:1px solid #b7cfe7;
+  color:#2b6cb0;
+  font-size:16px;
+}
+
+/* TABLE */
+table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px;
+}
+th,td{
+  border:1px solid #d6d6d6;
+  padding:8px;
+  text-align:center;
+}
+th{
+  background:#f0f8ff;
+  color:#2b6cb0;
+}
+
+/* RIGHT PANEL */
+.right{
+  flex:1;
+}
+
+.box{
+  background:#fff;
+  border:1px solid #b7cfe7;
+  border-radius:4px;
+  margin-bottom:15px;
+}
+.box h3{
+  margin:0;
+  padding:10px;
+  background:#eef6fd;
+  border-bottom:1px solid #b7cfe7;
+  color:#2b6cb0;
+  font-size:16px;
+}
+
+.row{
+  display:grid;
+  grid-template-columns:150px auto;
+  gap:6px;
+  padding:8px 12px;
+  font-size:14px;
+  border-bottom:1px solid #eee;
+}
+.row:last-child{border:none}
+
+.label{color:#1f6fb2;font-weight:600}
+.value{color:#111}
+
+.link{
+  color:#0056ff;
+  cursor:pointer;
+  font-weight:600;
+}
+
+/* BALANCE */
+.balance{
+  color:red;
+  font-weight:bold;
+  font-size:16px;
+  padding:12px;
+}
+
+/* INPUT */
+.input-row{
+  padding:12px;
+}
+.input-row input, select{
+  width:100%;
+  padding:6px;
+  border:1px solid #ccc;
+  border-radius:4px;
+}
+hr{border:none;border-top:1px solid #ccc;margin:10px 0}
+</style>
+</head>
+
+<body>
+
+<!-- NOTICE -->
+<div class="notice">
+  <div>★ Kindly download receipt after twelve (12) hours from fee receipt tab</div>
+  <div>★ For any discrepancy in fee due amount please raise query in Grievance section OR call at 7088413131</div>
+  <div>Call timing 9am to 5pm (Monday to Saturday except holidays)</div>
+</div>
+
+<div class="wrapper">
+
+<!-- LEFT SIDE -->
+<div class="left">
+  <h3>Academic Fee Detail (Amount in ₹)</h3>
+
+  <table>
+    <tr>
+      <th>Sem/Year</th>
+      <th>Fee Head</th>
+      <th>Current Dues</th>
+      <th>Scholarship / Discount</th>
+      <th>Paid Amount</th>
+      <th>Balance Amount</th>
+    </tr>
+
+    <tr><td>1st yr</td><td>Admission Fee</td><td>10,000.00</td><td>0.00</td><td>10,000.00</td><td>0.00</td></tr>
+    <tr><td>1st yr</td><td>Enrolment Fee</td><td>5,000.00</td><td>0.00</td><td>5,000.00</td><td>0.00</td></tr>
+    <tr><td>1st yr</td><td>Caution Money (Refundable)</td><td>3,000.00</td><td>0.00</td><td>3,000.00</td><td>0.00</td></tr>
+    <tr><td>1st yr</td><td>Other Charges (Half Yearly)</td><td>19,500.00</td><td>0.00</td><td>19,500.00</td><td>0.00</td></tr>
+    <tr><td>1st yr</td><td>Tuition Fee</td><td>137,400.00</td><td>0.00</td><td>0.00</td><td>137,400.00</td></tr>
+    <tr><td>1st yr</td><td>Bridge Course</td><td>5,000.00</td><td>0.00</td><td>0.00</td><td>5,000.00</td></tr>
+  </table>
+</div>
+
+<!-- RIGHT SIDE -->
+<div class="right">
+
+  <!-- STUDENT DETAILS -->
+  <div class="box">
+    <h3>Student Details</h3>
+    <div class="row"><span class="label">Student Name :</span><span class="value">SHIVAM DABRAL</span></div>
+    <div class="row"><span class="label">Admission No. :</span><span class="value">2510090007</span></div>
+    <div class="row"><span class="label">Program :</span><span class="value">BCA (Artificial Intelligence & Data Science)</span></div>
+    <div class="row"><span class="label">Curr. Year :</span><span class="value">1</span></div>
+    <div class="row"><span class="label">Curr. Semester :</span><span class="value">1</span></div>
+  </div>
+
+  <!-- FEE DETAILS -->
+  <div class="box">
+    <h3>Fee Details</h3>
+    <div class="row"><span class="label">Total Due (₹) :</span><span class="value">179,990.00</span></div>
+    <div class="row"><span class="label">Scholarship/Discount :</span><span class="value">0.00</span></div>
+    <div class="row"><span class="label">Paid Amount (₹) :</span><span class="value">40,000.00</span></div>
+    <div class="row"><span class="label">Excess Amount :</span><span class="value">0.00</span></div>
+    <div class="row"><span class="label">Fee Frequency :</span><span class="value">Half Yearly Basis</span></div>
+    <div class="row"><span class="label">Fee Installment :</span><span class="link">View Detail</span></div>
+
+    <hr>
+
+    <div class="balance">
+      Balance Amount (₹) : 139,990.00
+    </div>
+
+    <div class="input-row">
+      <label>Amount To Pay (Academic) (₹)</label>
+      <input value="0.00">
+    </div>
+
+    <div class="input-row">
+      <label>Total Amount To Pay (₹)</label>
+      <input value="0.00">
+    </div>
+
+    <div class="input-row">
+      <label>Payment Mode</label>
+      <select>
+        <option>Online</option>
+        <option>Offline</option>
+      </select>
+    </div>
+
+  </div>
+
+</div>
+
+</div>
+
+</body>
+</html>
